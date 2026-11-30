@@ -13,11 +13,11 @@
 </head>
 <body>
 
-    <h2>Lista  de Funconários </h2>
+    <h2>Lista  de Funcionários </h2>
 
     <table>
         <tr>
-            <td>N° de Funconários</td>
+            <td>N° do Funconário</td>
             <td>Nome</td>
             <td>CPF</td>
             <td>Email</td>

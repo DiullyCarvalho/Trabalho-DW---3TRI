@@ -4,7 +4,7 @@ require_once "conexao.php";
 
 $id_tutor = $_GET['id_tutor'];
 
-$sql = "SELECT id_tutor, nome, cpf, telefone FROM tutor WHERE id_tutor = ?";
+$sql = "SELECT id_tutor, nome, cpf, telefone, email, endereco FROM tutor WHERE id_tutor = ?";
 
 $comando = mysqli_prepare($conexao, $sql);
 
@@ -14,7 +14,7 @@ mysqli_stmt_execute($comando);
 
 $resultado = mysqli_stmt_get_result($comando);
 
-$servico = mysqli_fetch_array($resultado);
+$tutor = mysqli_fetch_array($resultado);
 ?>
 
 <!DOCTYPE html>
@@ -22,8 +22,7 @@ $servico = mysqli_fetch_array($resultado);
 
 <head>
     <meta charset="UTF-8">
-    <title>Editar serviço</title>
-    <link rel="stylesheet" href="estilo.css">
+    <title>Editar tutor</title>
 </head>
 
 <body>

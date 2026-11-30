@@ -44,7 +44,7 @@
                 echo "<td>$nome</td>";
                 echo "<td>$descricao</td>";
                 echo "<td>$preco</td>";
-                echo "<td><a href='editar_servicos.php?id_servicos=$id_servicos'>Editar</a></td>";
+                echo "<td><a href='editar_servico.php?id_servicos=$id_servicos'>Editar</a></td>";
             echo "</tr>";
         }
         ?>

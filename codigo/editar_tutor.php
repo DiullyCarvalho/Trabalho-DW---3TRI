@@ -45,7 +45,7 @@ $tutor = mysqli_fetch_array($resultado);
 
         Telefone:
         <br>
-        <input type="text" name="preco" value="<?php echo $tutor['telefone']; ?>">
+        <input type="text" name="telefone" value="<?php echo $tutor['telefone']; ?>">
         <br><br>
 
         Email:

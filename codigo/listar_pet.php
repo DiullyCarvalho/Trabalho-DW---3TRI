@@ -1,4 +1,4 @@
-
+o
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -38,7 +38,9 @@
         INNER JOIN tutor
         ON pet.id_tutor = tutor.id_tutor";
 
-        $resultados = mysqli_query($conexao, $sql);
+        $comando = mysqli_prepare($conexao, $sql);
+        mysqli_stmt_execute($comando);
+        $resultados = mysqli_stmt_get_result($comando);
 
         while ($linha = mysqli_fetch_array($resultados)) {
 

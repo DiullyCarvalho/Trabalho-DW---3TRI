@@ -30,7 +30,9 @@
 
         $sql = "SELECT * FROM tutor";
 
-        $resultados = mysqli_query($conexao, $sql);
+        $comando = mysqli_prepare($conexao, $sql);
+        mysqli_stmt_execute($comando);
+        $resultados = mysqli_stmt_get_result($comando);
 
         while ($linha = mysqli_fetch_array($resultados)) {
 

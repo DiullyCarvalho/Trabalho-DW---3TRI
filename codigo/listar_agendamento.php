@@ -35,9 +35,11 @@
         AND agendamento.id_funcionario = funcionario.id_funcionario
         AND agendamento.id_servicos = servicos.id_servicos";
         
-        $resultados = mysqli_query($conexao, $sql);
+        $comando = mysqli_prepare($conexao, $sql);
+        mysqli_stmt_execute($comando);
+        $resultados = mysqli_stmt_get_result($comando);
         
-        //quebra a variável $resultados em linhas (vetores/array)
+        
         while ($linha = mysqli_fetch_array($resultados)) {
             $id_agendamento = $linha['id_agendamento'];
             $nome_pet = $linha['nome_pet'];

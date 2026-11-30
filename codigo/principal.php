@@ -18,6 +18,7 @@
     <h2> <a href="listar_pet.php"> Listar pet</a> <br> </h2>
     <h2> <a href="listar_tutor.php"> Listar tutor</a> <br> </h2>
     <h2> <a href="pesquisar_agendamento.php"> Pesquisar</a> <br> </h2>
+    <h2> <a href="listar_funcionario.php"> Listar funcionário</a> <br> </h2>
 
 
     <h4> <a href="destruir_sessao.php"> Sair </a> <br> </h4>

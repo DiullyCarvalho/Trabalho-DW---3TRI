@@ -1,0 +1,61 @@
+<?php
+
+require_once "conexao.php";
+
+$id_funcionario = $_GET['id_funcionario'];
+
+$sql = "SELECT id_funcionario, nome, cpf, email FROM funcionario WHERE id_funcionario = ?";
+
+$comando = mysqli_prepare($conexao, $sql);
+
+mysqli_stmt_bind_param($comando, "i", $id_funcionario);
+
+mysqli_stmt_execute($comando);
+
+$resultado = mysqli_stmt_get_result($comando);
+
+$funcionario = mysqli_fetch_array($resultado);
+?>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Editar tutor</title>
+</head>
+
+<body>
+
+    <h1>Editar funcionario</h1>
+
+    <form action="salvar_edicao_funcionario.php" method="post">
+
+        <input type="hidden" name="id_funcionario" value="<?php echo $funcionario['id_funcionario']; ?>">
+
+        Nome:
+        <br>
+        <input type="text" name="nome" value="<?php echo $funcionario['nome']; ?>">
+        <br><br>
+
+        Nome:
+        <br>
+        <input type="text" name="cpf" value="<?php echo $funcionario['cpf']; ?>">
+        <br><br>
+
+        email:
+        <br>
+        <input type="text" name="email" value="<?php echo $funcionario['email']; ?>">
+        <br><br>
+
+        <input type="submit" value="Salvar alterações">
+
+    </form>
+
+    <br><br>
+
+    <a href="listar_funcionario.php">Voltar</a>
+
+</body>
+
+</html>

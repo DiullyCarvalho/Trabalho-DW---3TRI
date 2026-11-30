@@ -1,7 +1,7 @@
 <?php
 require_once "conexao.php";
 
-$id_servicos = $_POST['id_tutor'];
+$id_tutor = $_POST['id_tutor'];
 $nome= $_POST['nome'];
 $cpf = $_POST['cpf'];
 $telefone = $_POST['telefone'];

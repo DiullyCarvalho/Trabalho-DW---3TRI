@@ -13,7 +13,7 @@
 </head>
 <body>
 
-    <h2>Lista  de Funconários </h2>
+    <h2>Lista  de Tutor</h2>
 
     <table>
         <tr>

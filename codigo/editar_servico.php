@@ -1,6 +1,6 @@
 
 <?php
-require_once "verificar_sessao.php";
+
 require_once "conexao.php";
 
 $id_servicos = $_GET['id_servicos'];
@@ -31,7 +31,7 @@ $servico = mysqli_fetch_array($resultado);
 
     <h1>Editar serviço</h1>
 
-    <form action="salvar_edicao_servicos.php" method="post">
+    <form action="salvar_edicao_servico.php" method="post">
 
         <input type="hidden" name="id_servicos" value="<?php echo $servico['id_servicos']; ?>">
 

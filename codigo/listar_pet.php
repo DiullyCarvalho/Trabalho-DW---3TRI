@@ -1,4 +1,4 @@
-o
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,8 +24,7 @@ o
             <td>Especie</td>
             <td>Raça</td>
             <td>Sexo</td>
-            <td>Idade</td>
-            <td>vacinado</td>
+            <td>Vacinado</td>
             <td>Castrado</td>
 
         </tr>
@@ -47,23 +46,26 @@ o
             $id_pet = $linha['id_pet'];
             $nome_tutor = $linha['nome_tutor'];
             $nome = $linha['nome'];
+            $idade = $linha['idade'];
             $especie = $linha['especie'];
             $raca = $linha['raca'];
-            $sexo = $linha['sexo'];
-            $idade = $linha['idade'];
+            $sexo_biologico = $linha['sexo_biologico'];
             $vacinado = $linha['vacinado'];
             $castrado = $linha['castrado'];
             
 
             echo "<tr>";
-                echo "<td>$id_tutor</td>";
+                echo "<td>$id_pet</td>";
+                echo "<td>$nome_tutor</td>";
                 echo "<td>$nome</td>";
-                echo "<td>$cpf</td>";
-                echo "<td>$telefone</td>";
-                echo "<td>$email</td>";
-                echo "<td>$endereco</td>";
+                echo "<td>$idade</td>";
+                echo "<td>$especie</td>";
+                echo "<td>$raca</td>";
+                echo "<td>$sexo_biologico</td>";
+                echo "<td>$vacinado</td>";
+                echo "<td>$castrado</td>";
 
-                echo "<td><a href='editar_tutor.php?id_tutor=$id_tutor'>Editar</a></td>";
+                echo "<td><a href='editar_pet.php?id_pet=$id_pet'>Editar</a></td>";
             echo "</tr>";
         }
         ?>

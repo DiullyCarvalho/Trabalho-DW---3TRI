@@ -34,28 +34,23 @@ $servico = mysqli_fetch_array($resultado);
 
         <input type="hidden" name="id_servicos" value="<?php echo $servico['id_servicos']; ?>">
 
-        Nome:
-        <br>
+        <p>Nome do serviço:</p>
         <input type="text" name="nome" value="<?php echo $servico['nome']; ?>">
         <br><br>
 
-        Descrição:
-        <br>
+        <p>Descrição:</p>
         <textarea name="descricao"><?php echo $servico['descricao']; ?></textarea>
-        <br><br>
 
-        Preço:
-        <br>
+        <p>Preço:</p>
+        
         <input type="number" step="0.01" name="preco" value="<?php echo $servico['preco']; ?>">
-        <br><br>
+        
 
-        <input type="submit" value="Salvar alterações">
+        <input class="botaoacao" type="submit" value="Salvar alterações">
 
     </form>
 
-    <br><br>
-
-    <a href="listar_servicos.php">Voltar</a>
+    <a class="botaovoltar" href="listar_servicos.php">Voltar</a>
 
 </body>
 

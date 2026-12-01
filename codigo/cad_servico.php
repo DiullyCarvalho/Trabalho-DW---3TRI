@@ -12,20 +12,27 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Cadastre um Serviço</h1>
     <form action="salvar_servico.php" method="post" enctype="multipart/form-data">
 
 
-        Nome: <br>
-        <input type="text" name="nome"><br>
+        <p>Nome do serviço:</p>
+    <div>
+        <input type="text" name="nome">
+    </div>
+        
+        <p>Descrição:</p>
+    <div>
+        <input type="textarea" name="descricao">
+    </div>
 
-        Descrição: <br>
-        <input type="text" name="descricao"><br>
+        <p>Preço:</p>
+    <div>
+        <input type="decimal" name="preco">
+    </div>
 
-        Preço: <br>
-        <input type="decimal" name="preco"><br>
-
-        <input type="submit" value="Salvar">
+        <input class="botaoacao" type="submit" value="Salvar">
     </form>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> 
 </body>
 </html>

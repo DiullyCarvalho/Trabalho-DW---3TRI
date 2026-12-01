@@ -12,14 +12,14 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Lista Serviços</h2>
+    <h1>Lista Serviços</h1>
 
-    <table border="1">
+    <table>
         <tr>
-            <td>N° Serviço</td>
-            <td>Nome</td>
-            <td>Descrição</td>
-            <td>Preço</td>
+            <td class="cabecalho">N° Serviço</td>
+            <td class="cabecalho">Nome</td>
+            <td class="cabecalho">Descrição</td>
+            <td class="cabecalho">Preço</td>
         </tr>
 
     <?php
@@ -43,11 +43,11 @@ require_once "conexao.php";
                 echo "<td>$nome</td>";
                 echo "<td>$descricao</td>";
                 echo "<td>$preco</td>";
-                echo "<td><a href='editar_servico.php?id_servicos=$id_servicos'>Editar</a></td>";
+               echo "<td><a class='botaoeditar' href='editar_servico.php?id_servicos=$id_servicos'>Editar</a></td>";
             echo "</tr>";
         }
     ?>
-    </table><br>
-    <a href="principal.php">Voltar</a> <br> 
+    </table>
+    <a class="botaovoltar" href="principal.php">Voltar</a>
 </body>
 </html>

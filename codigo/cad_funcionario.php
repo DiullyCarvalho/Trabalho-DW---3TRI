@@ -7,21 +7,31 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Cadastro Funcionário</h1>
+    
     <form action="salvar_funcionario.php" method="post" enctype="multipart/form-data">
-        Nome do Funcionário: <br>
-        <input type="text" name="nome"><br>
+        <p>Nome do Funcionário:</p>
+    <div>
+        <input type="text" name="nome">
+    </div>
 
-        CPF: <br>
-        <input type="text" name="cpf"><br>
+        <p>CPF:</p>
+    <div>    
+        <input type="text" name="cpf">
+    </div>
 
-        E-mail: <br>
-        <input type="text" name="email"><br>
+        <p>E-mail:</p>
+    <div>
+        <input type="text" name="email">
+    </div>
 
-        Senha: <br>
-        <input type="text" name="senha"><br>
+        <p>Senha:</p>
+    <div>
+        <input type="text" name="senha">
+    </div>
 
-        <input type="submit" value="Criar conta">
+        <input class="botaoacao" type="submit" value="Criar conta">
     </form>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
 </body>
 </html>

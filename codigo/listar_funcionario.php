@@ -13,14 +13,14 @@ require_once "conexao.php";
 </head>
 <body>
 
-    <h2>Lista  de Funcionários</h2>
+    <h1>Lista  de Funcionários</h1>
 
-    <table border="1">
+    <table>
         <tr>
-            <td>N° do Funconário</td>
-            <td>Nome</td>
-            <td>CPF</td>
-            <td>Email</td>
+            <td class="cabecalho">N° do Funconário</td>
+            <td class="cabecalho">Nome</td>
+            <td class="cabecalho">CPF</td>
+            <td class="cabecalho">Email</td>
         </tr>
 
     <?php
@@ -43,12 +43,12 @@ require_once "conexao.php";
                 echo "<td>$nome</td>";
                 echo "<td>$cpf</td>";
                 echo "<td>$email</td>";
-                echo "<td><a href='editar_funcionario.php?id_funcionario=$id_funcionario'>Editar</a></td>";
+                echo "<td><a class='botaoeditar' href='editar_funcionario.php?id_funcionario=$id_funcionario'>Editar</a></td>";
             echo "</tr>";
         }
     ?>
     
     </table> <br>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
 </body>
 </html>

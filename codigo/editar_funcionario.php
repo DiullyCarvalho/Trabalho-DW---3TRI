@@ -34,28 +34,25 @@ $funcionario = mysqli_fetch_array($resultado);
 
         <input type="hidden" name="id_funcionario" value="<?php echo $funcionario['id_funcionario']; ?>">
 
-        Nome:
-        <br>
+        <p>Nome do funcionário:</p>
         <input type="text" name="nome" value="<?php echo $funcionario['nome']; ?>">
-        <br><br>
+       
 
-        Nome:
-        <br>
+        <p>CPF:</p>      
         <input type="text" name="cpf" value="<?php echo $funcionario['cpf']; ?>">
-        <br><br>
+        
 
-        email:
-        <br>
+        <p>E-mail</p>
+        
         <input type="text" name="email" value="<?php echo $funcionario['email']; ?>">
-        <br><br>
+        
 
-        <input type="submit" value="Salvar alterações">
+        <input class="botaoacao" type="submit" value="Salvar alterações">
 
     </form>
 
-    <br><br>
 
-    <a href="listar_funcionario.php">Voltar</a>
+    <a class="botaovoltar" href="listar_funcionario.php">Voltar</a>
 
 </body>
 

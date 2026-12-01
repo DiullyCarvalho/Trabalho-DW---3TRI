@@ -87,12 +87,6 @@ if (isset($_GET['valor'])) {
             }
 
         } 
-        
-        else {
-            ?>
-            
-        <?php
-        }
 
     } 
     

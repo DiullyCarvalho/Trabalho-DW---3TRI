@@ -7,16 +7,23 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="login">
-        <form action="verificar_login.php" method="post">
-            E-mail: <br>
-            <input class="caixatxt" type="text" name="email"> <br>
-            Senha: <br>
-            <input class="caixatxt" type="text" name="senha"> <br>
+    <h1>Pet Shop</h1>
+    <p>Sistema de Gerenciamento</p>
 
-            <input class="botaoenviar" type="submit" value="Logar">
-        </form>
+    <h2>Login</h2>
+
+<form action="verificar_login.php" method="post" enctype="multipart/form-data">
+    <div>
+        <p>E-mail:</p>
+          <input type="text" name="email"> 
     </div>
-    <a href="cad_funcionario.php">Não tenho cadastro.</a>
+    <div>
+        <p>Senha:</p> 
+            <input type="text" name="senha"> 
+    </div>
+
+            <input id="botaologar" type="submit" value="Logar">
+</form>
+    <a class="botaoacao" href="cad_funcionario.php">Não tenho cadastro.</a>
 </body>
 </html>

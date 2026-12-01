@@ -12,21 +12,38 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Aqui vai ter o cadastrar do pet, tutor, agendamento e serviços</h1>
-
-    <h2> <a href="cad_pet.php"> Cadastro do Pet</a> <br> </h2>
-    <h2> <a href="cad_servico.php"> Cadastro do Serviço</a><br></h2>
-    <h2> <a href="cad_tutor.php"> Cadastro do Tutor</a> <br> </h2>
-    <h2> <a href="cad_agendamento.php"> Cadastro do Agendamento</a> <br> </h2>
-    <h2> <a href="listar_agendamento.php"> Listar do Agendamento</a> <br> </h2>
-    <h2> <a href="listar_servicos.php"> Listar serviços</a> <br> </h2>
-    <h2> <a href="listar_pet.php"> Listar pet</a> <br> </h2>
-    <h2> <a href="listar_funcionario.php"> Listar funcionário</a> <br> </h2>
-    <h2> <a href="listar_tutor.php"> Listar tutor</a> <br> </h2>
-    <h2> <a href="pesquisar_agendamento.php"> Pesquisar</a> <br> </h2>
-
-
-    <h4> <a href="destruir_sessao.php"> Sair </a> <br> </h4>
+    <h1>Página Inicial</h1>
+<div class="principal">
+    <div>
+    <h3>Pesquisar</h3>
+    <a href="pesquisar_agendamento.php"> Pesquisar</a>
+    </div>
+    <div>
+        <h3>Pet</h3>
+    <a href="cad_pet.php"> Cadastro do Pet</a>
+    <a href="listar_pet.php"> Listar pet</a>
+    </div>
+    <div>
+        <h3>Serviço</h3>
+        <a href="cad_servico.php"> Cadastro do Serviço</a>
+        <a href="listar_servicos.php"> Listar serviços</a>
+    </div>
+    <div>
+        <h3>Tutor</h3>
+        <a href="cad_tutor.php"> Cadastro do Tutor</a>
+        <a href="listar_tutor.php"> Listar tutor</a>
+    </div>
+    <div>
+        <h3>Agendamento</h3>
+        <a href="cad_agendamento.php"> Cadastro do Agendamento</a>
+        <a href="listar_agendamento.php"> Listar do Agendamento</a>
+    </div>
+    <div> 
+        <h3>Funcionário</h3>
+        <a href="listar_funcionario.php"> Listar funcionário</a>
+    </div>
+</div>
+    <a class="botaovoltar" href="destruir_sessao.php"> Sair </a> 
 
 </body>
 </html>

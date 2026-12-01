@@ -32,6 +32,6 @@
 
         <input class="botaoacao" type="submit" value="Criar conta">
     </form>
-    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="index.php">Voltar</a> <br> 
 </body>
 </html>

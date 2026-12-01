@@ -1,5 +1,7 @@
 <?php
+require_once "verificar_sessao.php";
 require_once "conexao.php";
+
 
 $id_servicos = $_POST['id_servicos'];
 $nome= $_POST['nome'];

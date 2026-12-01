@@ -19,9 +19,10 @@ if (isset($_GET['valor'])) {
 <body>
     <h1 class="titulo">Pesquisar agendamentos</h1>
     <form class="formpesquisa" action="pesquisar_agendamento.php">
-        Nome do pet:
-        <input type="text" name="valor" value="<?php echo $valor; ?>">
-        <input type="submit" value="Pesquisar">
+
+        <p>Nome do pet:</p>
+        <div><input type="text" name="valor" value="<?php echo $valor; ?>"></div>
+        <div><input class="botaoacao" type="submit" value="Pesquisar"></div>
     </form>
 
     <?php
@@ -58,40 +59,50 @@ if (isset($_GET['valor'])) {
             while ($agendamento = mysqli_fetch_array($agendamentos)) {
     ?>
 
-                    <h2><?php echo $agendamento['nome_pet']; ?></h2>
+         <div class="pesquisar">
 
-                        <img class="fotopet" src="fotos_pet/<?php echo $agendamento['foto_pet']; ?>">
+            <h2><?php echo $agendamento['nome_pet']; ?></h2>
 
-                    <p>N° do agendamento: <?php echo $agendamento['id_agendamento']; ?></p>
+            <img class="fotopet" src="fotos_pet/<?php echo $agendamento['foto_pet']; ?>">
 
-                    <p>Tutor: <?php echo $agendamento['nome_tutor']; ?></p>
+            <p>N° do agendamento: <?php echo $agendamento['id_agendamento']; ?></p>
 
-                    <p>Funcionário: <?php echo $agendamento['nome_funcionario']; ?></p>
+            <p>Tutor: <?php echo $agendamento['nome_tutor']; ?></p>
 
-                    <p>Serviço: <?php echo $agendamento['nome_servico']; ?></p>
+            <p>Funcionário: <?php echo $agendamento['nome_funcionario']; ?></p>
 
-                    <p>Data: <?php echo $agendamento['data']; ?></p>
+            <p>Serviço: <?php echo $agendamento['nome_servico']; ?></p>
 
-                    <p>Horário: <?php echo $agendamento['horario']; ?></p>
+            <p>Data: <?php echo $agendamento['data']; ?></p>
 
-                    <p>Status: <?php echo $agendamento['status']; ?></p>
+            <p>Horário: <?php echo $agendamento['horario']; ?></p>
 
-                    <a class="editar" href="editar_agendamento.php?id_agendamento=<?php echo $agendamento['id_agendamento']; ?>">Editar agendamento</a>
-            <?php
+            <p>Status: <?php echo $agendamento['status']; ?></p>
+
+            <a class="botaoeditar" href="editar_agendamento.php?id_agendamento=<?php echo $agendamento['id_agendamento']; ?>">Editar agendamento</a>
+        </div>
+        
+        <?php
+            
             }
-        } else {
+
+        } 
+        
+        else {
             ?>
             <p>Digite algo para pesquisar</p>
         <?php
         }
 
-    } else {
+    } 
+    
+    else {
         $valor = "";
         ?>
         <p>Digite algo para pesquisar</p>
     <?php
     }
     ?>
-        <a class="voltar" href="principal.php">Voltar ao início</a>
+        <a class="botaovoltar" href="principal.php">Voltar</a>
 </body>
 </html>

@@ -31,15 +31,23 @@ if ($quantidade == 0) {
 
     mysqli_stmt_execute($comando);
 
-    echo "Horário livre! Agendamento realizado com sucesso.";
-    echo "<br><br>";
-    echo "<a href='principal.php'>Voltar ao início</a>";
-
-} else {
-
-    echo "Horário ocupado! Escolha outro horário.";
-    echo "<br><br>";
-    echo "<a href='cad_agendamento.php'>Voltar</a>";
-
+   header("Location: principal.php");
+   exit;
 }
+
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h2>Já existe um agendamento nessa data e horário, escolha outro horário!<h2>
+            <a class="botaovoltar" href="cad_agendamento.php">Voltar</a>
+    </div>
+</body>
+</html>

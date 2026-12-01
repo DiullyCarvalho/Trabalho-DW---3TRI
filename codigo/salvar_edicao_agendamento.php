@@ -20,11 +20,35 @@ mysqli_stmt_execute($comando);
 
 $resultado = mysqli_stmt_get_result($comando);
 
-if (mysqli_num_rows($resultado) > 0) {
-    echo "<p>Já existe um agendamento nessa data e horário!</p>";
+$quantidade = mysqli_num_rows($resultado);
 
-    echo "<a href='editar_agendamento.php?id_agendamento=$id_agendamento'>Voltar</a>";
+if ($quantidade == 0) {
+
+    $sql = "UPDATE agendamento SET id_pet = ?, id_funcionario = ?, id_servicos = ?, data = ?, horario = ?, status = ? WHERE id_agendamento = ?";
+
+    $comando = mysqli_prepare($conexao, $sql);
+
+    mysqli_stmt_bind_param($comando, "iiisssi", $id_pet, $id_funcionario, $id_servicos, $data, $horario, $status, $id_agendamento);
+
+    mysqli_stmt_execute($comando);
+
+    header("Location: listar_agendamento.php");
 
     exit;
 }
 ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h2>Já existe um agendamento nessa data e horário, escolha outro!</h2>
+        <a class="botaovoltar" href="editar_agendamento.php?id_agendamento=<?php echo (int) $id_agendamento; ?>">Voltar</a>
+    </div>
+</body>
+</html>

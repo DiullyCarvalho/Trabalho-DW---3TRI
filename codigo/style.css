@@ -1,0 +1,60 @@
+body {
+    background-color: #F5F8FF;
+    font-family: Arial;
+    color: #253A82;
+}
+
+form {
+    background-color: white;
+    width: 380px;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 15px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #C0E0FF;
+}
+
+form p {
+    text-align: left;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #88A2FF;
+    border-radius: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="file"],
+select, textarea {
+    display: block;
+    width: 100%;
+    background-color: #F5F8FF;
+}
+
+input[type="submit"], button {
+    display: block;
+    background-color: #253A82;
+    color: white;
+    width: 80%;
+    padding: 12px;
+    margin: 20px auto;
+    border-style: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #88A2FF;
+    color: #253A82;
+}
+

@@ -24,6 +24,6 @@
 
             <input id="botaologar" type="submit" value="Logar">
 </form>
-    <a class="botaoacao" href="cad_funcionario.php">Não tenho cadastro.</a>
+    <a class="botaoacao" href="cad_funcionario.php">Não tenho cadastro</a>
 </body>
 </html>

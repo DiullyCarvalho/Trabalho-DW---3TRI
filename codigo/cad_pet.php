@@ -56,8 +56,8 @@ require_once "conexao.php";
         <div><input type="file" name="foto"></div>
 
         <p>Informações extras:</p>
-        <input type="checkbox" name="vacinado" value="sim">Vacinado 
-        <input type="checkbox" name="castrado" value="sim">Castrado 
+        <input type="checkbox" name="vacinado" value="Sim">Vacinado 
+        <input type="checkbox" name="castrado" value="Sim">Castrado 
 
         <input class="botaoacao" type="submit" value="Salvar">
     </form>

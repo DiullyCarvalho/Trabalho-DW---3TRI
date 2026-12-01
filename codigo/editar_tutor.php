@@ -28,44 +28,33 @@ $tutor = mysqli_fetch_array($resultado);
 
 <body>
 
-    <h1>Editar serviço</h1>
+    <h1>Editar tutor</h1>
 
     <form action="salvar_edicao_tutor.php" method="post">
 
         <input type="hidden" name="id_tutor" value="<?php echo $tutor['id_tutor']; ?>">
 
-        Nome:
-        <br>
+        <p>Nome:</p>
         <input type="text" name="nome" value="<?php echo $tutor['nome']; ?>">
-        <br><br>
+        
 
-        CPF:
-        <br>
+        <p>CPF:</p>
         <input type="text" name="cpf" value="<?php echo $tutor['cpf']; ?>">
-        <br><br>
 
-        Telefone:
-        <br>
+        <p>Telefone:</p>
         <input type="text" name="telefone" value="<?php echo $tutor['telefone']; ?>">
-        <br><br>
 
-        Email:
-        <br>
+        <p>Email:</p>
         <input type="text" name="email" value="<?php echo $tutor['email']; ?>">
-        <br><br>
 
-        Endereco:
-        <br>
+        <p>Endereco:</p>
         <input type="text" name="endereco" value="<?php echo $tutor['endereco']; ?>">
-        <br><br>
 
-        <input type="submit" value="Salvar alterações">
+        <input class="botaoacao" type="submit" value="Salvar alterações">
 
     </form>
 
-    <br><br>
-
-    <a href="listar_servicos.php">Voltar</a>
+    <a class="botaovoltar" href="listar_servicos.php">Voltar</a>
 
 </body>
 

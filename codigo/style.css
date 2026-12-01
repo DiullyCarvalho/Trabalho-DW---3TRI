@@ -1,60 +1,272 @@
 body {
-    background-color: #F5F8FF;
-    font-family: Arial;
+    background-color: #ffff;
+    font-family: Arial, Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    color: #253A82;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+h1 {
+    background-color: #253A82;
+    color: #ffff;
+    font-size: 35px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #253A82;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 15px;
     color: #253A82;
 }
 
 form {
-    background-color: white;
+    background-color: #f7fbff;
     width: 380px;
     padding: 25px;
     margin: 30px auto;
     border-radius: 15px;
     border-style: solid;
-    border-width: 2px;
-    border-color: #C0E0FF;
+    border-color: #253A82;
+    text-align: center;
 }
 
-form p {
-    text-align: left;
+div {
+    margin-top: 5px;
+    margin-bottom: 8px;
 }
 
-input, select, textarea {
-    padding: 10px;
+
+input {
+    font-family: Arial, Georgia, 'Times New Roman', Times, serif;
+    background-color: #ffff;
+    color: #253A82;
+    font-size: 15px;
+    width: 300px;
+    padding: 8px;
     margin-top: 8px;
-    margin-bottom: 15px;
+    margin-bottom: 8px;
     border-style: solid;
     border-width: 1px;
     border-color: #88A2FF;
+    border-radius: 5px;
+}
+
+input:hover {
+    background-color: #e8edff;
+    border-color: #253A82;
+}
+
+textarea {
+    font-family: Arial, Georgia, 'Times New Roman', Times, serif;
+    background-color: #ffff;
+    color: #253A82;
+    font-size: 15px;
+    width: 300px;
+    padding: 8px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #88A2FF;
+    border-radius: 5px;
+}
+
+textarea:hover {
+    background-color: #e8edff;
+    border-color: #253A82;
+}
+
+select {
+    font-family: Arial, Georgia, 'Times New Roman', Times, serif;
+    background-color: white;
+    color: #253A82;
+    font-size: 15px;
+    width: 318px;
+    padding: 8px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #88A2FF;
+    border-radius: 5px;
+    
+}
+
+select:hover {
+    background-color: #e8edff;
+    border-color: #253A82;
+}
+
+hr {
+    border-style: solid;
+    border-width: 1px;
+    border-color: #FFB2F7;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.botaoacao {
+    background-color: #253A82;
+    color: #ffff;
+    width: 150px;
+    padding: 12px;
+    margin: 20px 30px;
     border-radius: 8px;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="number"],
-input[type="date"],
-input[type="time"],
-input[type="file"],
-select, textarea {
-    display: block;
-    width: 100%;
-    background-color: #F5F8FF;
-}
-
-input[type="submit"], button {
-    display: block;
+#botaologar {
     background-color: #253A82;
-    color: white;
-    width: 80%;
+    color: #ffff;
+    width: 150px;
     padding: 12px;
     margin: 20px auto;
-    border-style: none;
     border-radius: 8px;
-    font-size: 16px;
 }
 
-input[type="submit"]:hover, button:hover {
+.botaovoltar {
+    background-color: #E3FC87;
+    color: #253A82;
+    padding: 10px 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.botaoeditar {
+    background-color: #FFB2F7;
+    color: #88A2FF;
+    width: 150px;
+    padding: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.botaoacao:hover {
     background-color: #88A2FF;
     color: #253A82;
 }
 
+#botaologar:hover {
+    background-color: #88A2FF;
+    color: #253A82;
+}
+
+.botaovoltar:hover {
+    background-color: #172c72;
+    color: #E3FC87;
+}
+
+.botaoeditar:hover {
+    background-color: #88A2FF;
+    color: #FFB2F7;
+}
+
+
+input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+input[type="radio"] {
+    width: 15px;
+    height: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+table {
+    width: 1500px;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+td {
+    padding: 18px;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #88A2FF;
+}
+
+th {
+    padding: 18px;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #88A2FF;
+}
+
+.cabecalho {
+    background-color: #88A2FF;
+    color: #172c72;
+}
+
+.pesquisar {
+    background-color: #f7fbff;
+    width: 380px;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: #253A82;
+    text-align: center;
+}
+
+.principal {
+   background-color: #f7fbff;
+    width: 900px;
+    padding: 25px;
+    margin: 30px auto;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #88A2FF;
+    border-radius: 15px;
+}
+
+.principal div {
+    background-color: #C0E0FF;
+    height: 100px;
+    padding: 25px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.principal a {
+    background-color: #253A82;
+    color: white;
+    font-size: 16px;
+    padding: 15px 40px;
+    margin: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.principal a:hover {
+    background-color: #88A2FF;
+    border-color: #172c72;
+}

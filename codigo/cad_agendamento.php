@@ -8,7 +8,8 @@ require_once "conexao.php";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro do Agendamento</title>
 </head>
 <body>
     <form action="salvar_agendamento.php" method="post" enctype="multipart/form-data">
@@ -87,5 +88,6 @@ require_once "conexao.php";
 
         <input type="submit" value="Salvar">
     </form>
+    <a href="principal.php">Voltar</a> <br> 
 </body>
 </html>

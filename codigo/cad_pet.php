@@ -3,17 +3,16 @@ require_once "verificar_sessao.php";
 require_once "conexao.php";
 ?>
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro do Pet</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form action="salvar_pet.php" method="post" enctype="multipart/form-data">
-
 
         Nome do Pet: <br>
         <input type="text" name="nome"><br>
@@ -61,5 +60,6 @@ require_once "conexao.php";
 
         <input type="submit" value="Salvar">
     </form>
+    <a href="principal.php">Voltar</a> <br> 
 </body>
 </html>

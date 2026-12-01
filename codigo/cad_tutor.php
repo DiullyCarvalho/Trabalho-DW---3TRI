@@ -8,10 +8,12 @@ require_once "conexao.php";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro Tutor</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form action="salvar_tutor.php" method="post" enctype="multipart/form-data">
+      
         Nome do Tutor: <br>
         <input type="text" name="nome"><br>
 
@@ -27,8 +29,8 @@ require_once "conexao.php";
         Endereço: <br>
         <input type="text" name="endereco"><br>
 
-
         <input type="submit" value="Cadastrar">
     </form>
+    <a href="principal.php">Voltar</a> <br> 
 </body>
 </html>

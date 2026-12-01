@@ -1,19 +1,20 @@
+<?php
+require_once "verificar_sessao.php";
+require_once "conexao.php";
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        table, tr, td {
-            border-style: solid;
-        }
-    </style>
+    <title>Lista agendamento</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h2>Lista Agendamento</h2>
 
-    <table>
+    <table border="1px">
         <tr>
             <td>N° Agendamento</td>
             <td>Nome pet</td>
@@ -24,11 +25,12 @@
             <td>Horário</td>
             <td>Status</td>
         </tr>
-        <?php
+
+    <?php
         require_once "conexao.php";
         
         $sql = "SELECT agendamento.*, pet.nome AS nome_pet, tutor.nome AS nome_tutor,
-        funcionario.nome AS nome_funcionario, servicos.nome AS nome_servico
+ funcionario.nome AS nome_funcionario, servicos.nome AS nome_servico
         FROM agendamento, pet, tutor, funcionario, servicos
         WHERE agendamento.id_pet = pet.id_pet
         AND pet.id_tutor = tutor.id_tutor
@@ -64,9 +66,10 @@
         }
             
             
-            ?>
+    ?>
 
-    </table>
-    <br>
+    </table><br>
+    <a href="principal.php">Voltar</a> <br> 
+
 </body>
 </html>

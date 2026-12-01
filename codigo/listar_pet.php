@@ -1,21 +1,20 @@
+<?php
+require_once "verificar_sessao.php";
+require_once "conexao.php";
+?>
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista Serviços</title>
-    <style>
-        table, tr, td {
-            border-style: solid;
-        }
-    </style>
+    <title>Lista Pet</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <h2>Lista  dos Pets </h2>
 
-    <table>
+    <table border="1">
         <tr>
             <td>N° dos Pets</td>
             <td>Nome do Tutor</td>
@@ -26,10 +25,9 @@
             <td>Sexo</td>
             <td>Vacinado</td>
             <td>Castrado</td>
-
         </tr>
 
-        <?php
+    <?php
         require_once "conexao.php";
     
         $sql = "SELECT pet.*, tutor.nome AS nome_tutor
@@ -68,10 +66,8 @@
                 echo "<td><a href='editar_pet.php?id_pet=$id_pet'>Editar</a></td>";
             echo "</tr>";
         }
-        ?>
-
-    </table>
-    <br>
-
+    ?>
+    </table><br>
+    <a href="principal.php">Voltar</a> <br> 
 </body>
 </html>

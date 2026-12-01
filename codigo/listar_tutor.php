@@ -1,21 +1,20 @@
+<?php
+require_once "verificar_sessao.php";
+require_once "conexao.php";
+?>
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista Serviços</title>
-    <style>
-        table, tr, td {
-            border-style: solid;
-        }
-    </style>
+    <title>Lista Tutor</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <h2>Lista  de Tutor</h2>
 
-    <table>
+    <table border="1">
         <tr>
             <td>N° do Tutor</td>
             <td>Nome</td>
@@ -25,7 +24,7 @@
             <td>Endereço</td>
         </tr>
 
-        <?php
+    <?php
         require_once "conexao.php";
 
         $sql = "SELECT * FROM tutor";
@@ -54,10 +53,8 @@
                 echo "<td><a href='editar_tutor.php?id_tutor=$id_tutor'>Editar</a></td>";
             echo "</tr>";
         }
-        ?>
-
-    </table>
-    <br>
-
+    ?>
+    </table><br>
+    <a href="principal.php">Voltar</a> <br> 
 </body>
 </html>

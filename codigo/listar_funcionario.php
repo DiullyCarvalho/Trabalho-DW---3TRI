@@ -1,21 +1,21 @@
+<?php
+require_once "verificar_sessao.php";
+require_once "conexao.php";
+?>
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista Serviços</title>
-    <style>
-        table, tr, td {
-            border-style: solid;
-        }
-    </style>
+    <title>Lista Funcionário</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h2>Lista  de Funcionários </h2>
+    <h2>Lista  de Funcionários</h2>
 
-    <table>
+    <table border="1">
         <tr>
             <td>N° do Funconário</td>
             <td>Nome</td>
@@ -23,7 +23,7 @@
             <td>Email</td>
         </tr>
 
-        <?php
+    <?php
         require_once "conexao.php";
 
         $sql = "SELECT * FROM funcionario";
@@ -33,7 +33,6 @@
         $resultados = mysqli_stmt_get_result($comando);
 
         while ($linha = mysqli_fetch_array($resultados)) {
-
             $id_funcionario = $linha['id_funcionario'];
             $nome = $linha['nome'];
             $cpf = $linha['cpf'];
@@ -47,10 +46,9 @@
                 echo "<td><a href='editar_funcionario.php?id_funcionario=$id_funcionario'>Editar</a></td>";
             echo "</tr>";
         }
-        ?>
-
-    </table>
-    <br>
-
+    ?>
+    
+    </table> <br>
+    <a href="principal.php">Voltar</a> <br> 
 </body>
 </html>

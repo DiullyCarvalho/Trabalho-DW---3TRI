@@ -18,35 +18,28 @@ $agendamento = mysqli_fetch_array($resultado);
 ?>
 
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Editar agendamento</title>
-    <link rel="stylesheet" href="estilo.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Agendamento</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
     <h1>Editar agendamento</h1>
 
     <form action="salvar_edicao_agendamento.php" method="post">
 
         <input type="hidden" name="id_agendamento" value="<?php echo $agendamento['id_agendamento']; ?>">
 
-        Nome do pet:
-        <br>
+        Nome do pet:<br>
         <select name="id_pet">
 
             <?php
             $sql = "SELECT * FROM pet";
-
             $comando = mysqli_prepare($conexao, $sql);
-
             mysqli_stmt_execute($comando);
-
             $pets = mysqli_stmt_get_result($comando);
-
             while ($pet = mysqli_fetch_array($pets)) {
 
                 $id_pet = $pet['id_pet'];

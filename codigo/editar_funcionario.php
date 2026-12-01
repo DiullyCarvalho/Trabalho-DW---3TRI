@@ -18,11 +18,12 @@ $funcionario = mysqli_fetch_array($resultado);
 ?>
 
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Editar tutor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Funcionario</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>

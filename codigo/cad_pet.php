@@ -12,16 +12,17 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Cadastre um Pet</h1>
     <form action="salvar_pet.php" method="post" enctype="multipart/form-data">
 
-        Nome do Pet: <br>
+        <p>Nome do Pet:</p> 
         <input type="text" name="nome"><br>
 
-        Tutor do Pet: <br>
+        <p>Nome do Tutor:</p>
 
         <select name="id_tutor">
 
-            <?php
+        <?php
             require_once "conexao.php";
 
             $sql = "SELECT * FROM tutor";
@@ -35,31 +36,31 @@ require_once "conexao.php";
                 $nome = $tutor['nome'];
                 echo "<option value='$id_tutor'>$nome</option>";
             }
-            ?>
-        </select> <br><br>
+        ?>
+        </select> 
 
-        Especie: <br>
-        <input type="text" name="especie"><br>
+        <p>Espécie:</p>
+        <div><input type="text" name="especie"></div>
 
-        Raça: <br>
-        <input type="text" name="raca"><br>
+        <p>Nome Raça:</p>
+        <div><input type="text" name="raca"></div>
 
-        Sexo biológico: <br>
-        <input type="radio" name="sexo_biologico" value="Fêmea">Fêmea <br>
-        <input type="radio" name="sexo_biologico" value="Macho">Macho <br>
+        <p>Sexo Biológico:</p>
+        <input type="radio" name="sexo_biologico" value="Fêmea">Fêmea 
+        <input type="radio" name="sexo_biologico" value="Macho">Macho 
 
-        Idade: <br>
-        <input type="text" name="idade"><br>
+        <p>Idade:</p>
+        <div><input type="text" name="idade"></div>
 
-        Foto: <br>
-        <input type="file" name="foto"><br><br>
+        <p>Nome do Pet:</p>
+        <div><input type="file" name="foto"></div>
 
-        Informações extras:<br>
-        <input type="checkbox" name="vacinado" value="sim">Vacinado <br>
-        <input type="checkbox" name="castrado" value="sim">Castrado <br><br>
+        <p>Informações extras:</p>
+        <input type="checkbox" name="vacinado" value="sim">Vacinado 
+        <input type="checkbox" name="castrado" value="sim">Castrado 
 
-        <input type="submit" value="Salvar">
+        <input class="botaoacao" type="submit" value="Salvar">
     </form>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
 </body>
 </html>

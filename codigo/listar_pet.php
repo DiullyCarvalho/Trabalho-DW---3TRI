@@ -12,19 +12,19 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Lista  dos Pets </h2>
+    <h1>Lista  dos Pets </h1>
 
-    <table border="1">
+    <table>
         <tr>
-            <td>N° dos Pets</td>
-            <td>Nome do Tutor</td>
-            <td>Nome</td>
-            <td>Idade</td>
-            <td>Especie</td>
-            <td>Raça</td>
-            <td>Sexo</td>
-            <td>Vacinado</td>
-            <td>Castrado</td>
+            <td class="cabecalho">N° dos Pets</td>
+            <td class="cabecalho">Nome do Tutor</td>
+            <td class="cabecalho">Nome</td>
+            <td class="cabecalho">Idade</td>
+            <td class="cabecalho">Especie</td>
+            <td class="cabecalho">Raça</td>
+            <td class="cabecalho">Sexo</td>
+            <td class="cabecalho">Vacinado</td>
+            <td class="cabecalho">Castrado</td>
         </tr>
 
     <?php
@@ -63,11 +63,11 @@ require_once "conexao.php";
                 echo "<td>$vacinado</td>";
                 echo "<td>$castrado</td>";
 
-                echo "<td><a href='editar_pet.php?id_pet=$id_pet'>Editar</a></td>";
+                echo "<td><a class='botaoeditar' href='editar_pet.php?id_pet=$id_pet'>Editar</a></td>";
             echo "</tr>";
         }
     ?>
-    </table><br>
-    <a href="principal.php">Voltar</a> <br> 
+    </table>
+    <a class="botaovoltar" href="principal.php">Voltar</a> 
 </body>
 </html>

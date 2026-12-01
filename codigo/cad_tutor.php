@@ -12,25 +12,36 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Cadastre um tutor</h1>
     <form action="salvar_tutor.php" method="post" enctype="multipart/form-data">
       
-        Nome do Tutor: <br>
+        <p>Nome do Tutor:</p>
+    <div>
         <input type="text" name="nome"><br>
-
-        CPF: <br>
+    </div>
+    
+        <p>CPF:</p>
+    <div>
         <input type="text" name="cpf"><br>
-
-        Telefone: <br>
+    </div>
+    
+        <p>Telefone:</p>
+    <div>
         <input type="text" name="telefone"><br>
-
-        Email: <br>
+    </div>
+    
+        <p>E-mail:</p>
+    <div>
         <input type="email" name="email"><br>
+    </div>
 
-        Endereço: <br>
+        <p>Endereço:</p>
+    <div>
         <input type="text" name="endereco"><br>
+    </div>
 
-        <input type="submit" value="Cadastrar">
+        <input class="botaoacao" type="submit" value="Cadastrar">
     </form>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
 </body>
 </html>

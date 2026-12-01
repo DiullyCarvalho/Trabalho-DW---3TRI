@@ -12,16 +12,16 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Lista  de Tutor</h2>
+    <h1>Lista  de Tutor</h1>
 
-    <table border="1">
+    <table>
         <tr>
-            <td>N° do Tutor</td>
-            <td>Nome</td>
-            <td>CPF</td>
-            <td>Telefone</td>
-            <td>Email</td>
-            <td>Endereço</td>
+            <td class="cabecalho">N° do Tutor</td>
+            <td class="cabecalho">Nome</td>
+            <td class="cabecalho">CPF</td>
+            <td class="cabecalho">Telefone</td>
+            <td class="cabecalho">Email</td>
+            <td class="cabecalho">Endereço</td>
         </tr>
 
     <?php
@@ -50,11 +50,11 @@ require_once "conexao.php";
                 echo "<td>$email</td>";
                 echo "<td>$endereco</td>";
 
-                echo "<td><a href='editar_tutor.php?id_tutor=$id_tutor'>Editar</a></td>";
+                echo "<td><a class='botaoeditar' href='editar_tutor.php?id_tutor=$id_tutor'>Editar</a></td>";
             echo "</tr>";
         }
     ?>
-    </table><br>
-    <a href="principal.php">Voltar</a> <br> 
+    </table>
+    <a class="botaovoltar" href="principal.php">Voltar</a> 
 </body>
 </html>

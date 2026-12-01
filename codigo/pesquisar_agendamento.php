@@ -90,7 +90,7 @@ if (isset($_GET['valor'])) {
         
         else {
             ?>
-            <p>Digite algo para pesquisar</p>
+            
         <?php
         }
 
@@ -99,7 +99,7 @@ if (isset($_GET['valor'])) {
     else {
         $valor = "";
         ?>
-        <p>Digite algo para pesquisar</p>
+        
     <?php
     }
     ?>

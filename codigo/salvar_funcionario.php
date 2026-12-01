@@ -16,5 +16,5 @@ mysqli_stmt_bind_param($comando, "ssss", $nome, $cpf, $email, $nova_senha);
 
 mysqli_stmt_execute($comando);
 
-header("Location: index.php");
+header("Location: principal.php");
 ?>

@@ -20,33 +20,11 @@ mysqli_stmt_execute($comando);
 
 $resultado = mysqli_stmt_get_result($comando);
 
-$quantidade = mysqli_num_rows($resultado);
+if (mysqli_num_rows($resultado) > 0) {
+    echo "<p>Já existe um agendamento nessa data e horário!</p>";
 
-if ($quantidade == 0) {
+    echo "<a href='editar_agendamento.php?id_agendamento=$id_agendamento'>Voltar</a>";
 
-    $sql = "UPDATE agendamento SET id_pet = ?, id_funcionario = ?, id_servicos = ?, data = ?, horario = ?, status = ? WHERE id_agendamento = ?";
-
-    $comando = mysqli_prepare($conexao, $sql);
-
-    mysqli_stmt_bind_param($comando, "iiisssi", $id_pet, $id_funcionario, $id_servicos, $data, $horario, $status, $id_agendamento);
-
-    mysqli_stmt_execute($comando);
-
-     if (mysqli_stmt_execute($comando)) {
-
-        echo "Agendamento salvo com sucesso!";
-
-    } else {
-
-        echo "Erro ao salvar o agendamento!";
-    }
-
-    } else {
-
-    echo "Horário ocupado!";
-    
-    }
-
-echo "<br><br>";
-echo "<a href='listar_agendamento.php'>Voltar</a>";
+    exit;
+}
 ?>

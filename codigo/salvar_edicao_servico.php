@@ -14,12 +14,7 @@ $comando = mysqli_prepare($conexao, $sql);
 
 mysqli_stmt_bind_param($comando, "ssdi", $nome, $descricao, $preco, $id_servicos);
 
-if (mysqli_stmt_execute($comando)) {
-    header("Location: listar_servicos.php");
-    exit;
+mysqli_stmt_execute($comando);
 
-
-} else {
-    echo "Erro ao editar serviço.";
-}
+header("Location: listar_servico.php");
 ?>

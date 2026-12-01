@@ -35,8 +35,9 @@ if ($quantidade == 0) {
     header("Location: listar_agendamento.php");
 
     exit;
-}
+    }
 ?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

@@ -21,7 +21,6 @@ if ($quantidade == 1) {
         $nome = $linha['nome'];
         $email = $linha['email'];
         $id_funcionario = $linha['id_funcionario'];
-        // $foto = $linha['foto'];
 
         session_start();
         $_SESSION['email'] = $email;
@@ -35,3 +34,4 @@ if ($quantidade == 1) {
 } else {
     header("Location: index.php?erro=login&email=$email");
 }
+?>

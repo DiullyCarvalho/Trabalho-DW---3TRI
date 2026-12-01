@@ -48,7 +48,7 @@ require_once "conexao.php";
         }
     ?>
     
-    </table> <br>
-    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
+    </table> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> 
 </body>
 </html>

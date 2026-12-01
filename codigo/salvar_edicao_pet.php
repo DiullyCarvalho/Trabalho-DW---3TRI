@@ -60,4 +60,5 @@ mysqli_stmt_bind_param($comando, "sisssssssi", $nome, $id_tutor, $especie, $raca
 mysqli_stmt_execute($comando);
 
 header("Location: listar_pet.php");
+
 ?>

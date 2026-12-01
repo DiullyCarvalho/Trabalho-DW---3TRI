@@ -30,9 +30,9 @@ $agendamento = mysqli_fetch_array($resultado);
 
     <form action="salvar_edicao_agendamento.php" method="post">
 
-        <input type="hidden" name="id_agendamento" value="<?php echo $agendamento['id_agendamento']; ?>">
+    <input type="hidden" name="id_agendamento" value="<?php echo $agendamento['id_agendamento']; ?>">
 
-        Nome do pet:<br>
+        <p>Nome do Pet:</p>
         <select name="id_pet">
 
             <?php
@@ -56,10 +56,9 @@ $agendamento = mysqli_fetch_array($resultado);
             ?>
 
         </select>
-        <br><br>
+        
 
-        Nome do funcionário:
-        <br>
+        <p>Nome do funcionário:</p>
         <select name="id_funcionario">
 
             <?php
@@ -87,10 +86,8 @@ $agendamento = mysqli_fetch_array($resultado);
             ?>
 
         </select>
-        <br><br>
 
-        Serviço:
-        <br>
+        <p>Serviço:</p>
         <select name="id_servicos">
 
             <?php
@@ -118,30 +115,24 @@ $agendamento = mysqli_fetch_array($resultado);
             ?>
 
         </select>
-        <br><br>
 
-        Data:
-        <br>
+        <p>Data:</p>
         <input type="date" name="data" value="<?php echo $agendamento['data']; ?>">
-        <br><br>
 
-        Horário:
-        <br>
+        <p>Horário:</p>
         <input type="time" name="horario" value="<?php echo $agendamento['horario']; ?>">
-        <br><br>
 
-        Status:
-        <br>
+        <p>Status:</p>
         <input type="text" name="status" value="<?php echo $agendamento['status']; ?>">
         <br><br>
 
-        <input type="submit" value="Salvar alterações">
+        <input class="botaoacao" type="submit" value="Salvar alterações">
 
     </form>
 
-    <br><br>
+  
 
-    <a href="listar_agendamento.php">Voltar</a>
+    <a class="botaovoltar" href="listar_agendamento.php">Voltar</a>
 
 </body>
 

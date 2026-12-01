@@ -12,19 +12,19 @@ require_once "conexao.php";
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Lista Agendamento</h2>
+    <h1>Lista Agendamento</h1>
 
-    <table border="1px">
+    <table>
         <tr>
-            <td>N° Agendamento</td>
-            <td>Nome pet</td>
-            <td>Nome tutor</td>
-            <td>Nome funcionário</td>
-            <td>Serviço</td>
-            <td>Data</td>
-            <td>Horário</td>
-            <td>Status</td>
-        </tr>
+            <td class="cabecalho">N° Agendamento</td>
+            <td class="cabecalho">Nome pet</td>
+            <td class="cabecalho">Nome tutor</td>
+            <td class="cabecalho">Nome funcionário</td>
+            <td class="cabecalho">Serviço</td>
+            <td class="cabecalho">Data</td>
+            <td class="cabecalho">Horário</td>
+            <td class="cabecalho">Status</td>
+        </tr> 
 
     <?php
         require_once "conexao.php";
@@ -61,7 +61,7 @@ require_once "conexao.php";
                 echo "<td>$data</td>";
                 echo "<td>$horario</td>";
                 echo "<td>$status</td>";
-                echo "<td><a href='editar_agendamento.php?id_agendamento=$id_agendamento'>Editar</a></td>";
+                echo "<td><a class='botaoeditar' href='editar_agendamento.php?id_agendamento=$id_agendamento'>Editar</a></td>";
             echo "</tr>";
         }
             
@@ -69,7 +69,7 @@ require_once "conexao.php";
     ?>
 
     </table><br>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a> <br> 
 
 </body>
 </html>

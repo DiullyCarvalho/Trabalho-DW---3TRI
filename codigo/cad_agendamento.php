@@ -12,21 +12,29 @@ require_once "conexao.php";
     <title>Cadastro do Agendamento</title>
 </head>
 <body>
+    <h1>Cadastre um Agendamento</h1>
+
     <form action="salvar_agendamento.php" method="post" enctype="multipart/form-data">
-        Data: <br>
-        <input type="date" name="data"><br>
+        <p>Data:</p>
+    <div> 
+        <input type="date" name="data">
+    </div>
 
-        Horário: <br>
-        <input type="time" name="horario"><br>
+       <p>Horário:</p>
+    <div>
+        <input type="time" name="horario">
+    </div>
 
-        Status: <br>
-        <input type="text" name="status"><br>
+        <p>Status:</p>
+    <div>    
+        <input type="text" name="status">
+    </div>
 
-        Nome do Pet: <br>
+       <p> Nome do Pet: </p>
 
         <select name="id_pet">
 
-            <?php
+        <?php
             require_once "conexao.php";
 
             $sql = "SELECT * FROM pet";
@@ -40,15 +48,15 @@ require_once "conexao.php";
                 $nome = $pet['nome'];
                 echo "<option value='$id_pet'>$nome</option>";
             }
-            ?>
-        </select> <br>
+        ?>
+        </select> 
 
 
-        Nome do Funcionário: <br>
+        <p>Nome do Funcionário:</p> 
 
         <select name="id_funcionario">
 
-            <?php
+        <?php
             require_once "conexao.php";
 
             $sql = "SELECT * FROM funcionario";
@@ -62,14 +70,14 @@ require_once "conexao.php";
                 $nome = $funcionario['nome'];
                 echo "<option value='$id_funcionario'>$nome</option>";
             }
-            ?>
-        </select> <br>
+        ?>
+        </select> 
 
-        Serviços: <br>
+        <p>Serviços:</p> 
 
         <select name="id_servicos">
 
-            <?php
+        <?php
             require_once "conexao.php";
 
             $sql = "SELECT * FROM servicos";
@@ -83,11 +91,11 @@ require_once "conexao.php";
                 $nome = $servicos['nome'];
                 echo "<option value='$id_servicos'>$nome</option>";
             }
-            ?>
-        </select> <br><br>
+        ?>
+        </select>
 
-        <input type="submit" value="Salvar">
+        <input class="botaoacao" type="submit" value="Salvar">
     </form>
-    <a href="principal.php">Voltar</a> <br> 
+    <a class="botaovoltar" href="principal.php">Voltar</a>
 </body>
 </html>

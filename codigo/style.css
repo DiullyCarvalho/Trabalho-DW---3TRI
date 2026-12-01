@@ -130,6 +130,7 @@ hr {
     padding: 12px;
     margin: 20px 30px;
     border-radius: 8px;
+    text-decoration: none;
 }
 
 #botaologar {
@@ -139,6 +140,7 @@ hr {
     padding: 12px;
     margin: 20px auto;
     border-radius: 8px;
+    text-decoration: none;
 }
 
 .botaovoltar {
@@ -269,4 +271,10 @@ th {
 .principal a:hover {
     background-color: #88A2FF;
     border-color: #172c72;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
 }
